@@ -90,3 +90,7 @@ target/
 
 atlas
 cil.txt
+
+local_s3/
+data/
+models/
